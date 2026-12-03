@@ -23,7 +23,7 @@
 9. [Budget](Budget.md)
 10. [Appendix](Appendix.md)
 
-## 1. Team Names and Project Abstract
+## 1. [Team Names and Project Abstract](Project-Abstract.md)
 
 ### Project Team
 
@@ -41,7 +41,7 @@
 
 Nibl is a zero-budget Cincinnati web application that shifts dining reviews from entire restaurants to individual dishes. Diners search nearby menu items within five miles of UC, inspect three-state allergen tags (conflict, reported absent, or unknown), and submit 1-5-star-reviews. Built with React, Python, and Firebase, Nibl pairs atomic ratings with personalized dish recommendations.
 
-## [2. Project Description](Project-Description.md)
+## 2. [Project_Description](Project-Description.md)
 
 Team Name:
 
