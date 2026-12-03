@@ -159,7 +159,7 @@ Development is partitioned into 20 tasks across four core subsystems, balanced a
 
 - Apr 16, 2027: Complete 24-hour stability probes, concurrency stress tests, and final release validation.
 
-## 5. ABET Concerns Essay
+## 5. [ABET Concerns Essay](Project-Constraints.md)
 
 Engineering a public-facing social dining platform requires balancing economic feasibility, legal intellectual property boundaries, and user health safety. Nibl's architecture directly addresses these real-world engineering constraints:
 
